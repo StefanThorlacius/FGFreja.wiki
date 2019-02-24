@@ -24,6 +24,7 @@ Manufacture     Model
 
 
 To see all options add -h as a script parameter
+
 `>python FGFreja -h`
 
 # Examples
