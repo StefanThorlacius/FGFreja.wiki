@@ -26,6 +26,7 @@ PeakTech        P4165
 To see all options add -h as a script parameter
 `>python FGFreja -h`
 
+# Examples
 **Example 1, converting analouge values**
 Convert a file with, test_2.txt, with the numbers (analouge values in volt) -25.0 -5 0 5 10 5 0 -5 -10 -5 0 5 5 5 5 0 
 to a function generator file targeting PeakTech P4165
