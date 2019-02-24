@@ -16,11 +16,11 @@ The parameter file specifiy either a series of analouge values or a stream of 0 
 Currently the script support the following function generators
 
 Manufacture     Model
-PeakTech        P4120
-PeakTech        P4121
-PeakTech        P4124
-PeakTech        P4125
-PeakTech        P4165
+* PeakTech        P4120
+* PeakTech        P4121
+* PeakTech        P4124
+* PeakTech        P4125
+* PeakTech        P4165
 
 
 To see all options add -h as a script parameter
@@ -30,12 +30,14 @@ To see all options add -h as a script parameter
 **Example 1, converting analouge values**
 Convert a file with, test_2.txt, with the numbers (analouge values in volt) -25.0 -5 0 5 10 5 0 -5 -10 -5 0 5 5 5 5 0 
 to a function generator file targeting PeakTech P4165
+
 `>python FG_Besel.py -i test_2.txt -f P4165`
 This create the file test_2.bin ready to be loaded into the function generator
 
 **Example 2, converting a logic stream**
 Convert a file with, test_3.txt, with the logic values 0001010001010
 to a function generator file targeting PeakTech P4165 with values adapted for 3.3V logic
+
 `>python FG_Besel.py -i test_3.txt -f P4165 -j -c CMOS:3.3`
 
 
