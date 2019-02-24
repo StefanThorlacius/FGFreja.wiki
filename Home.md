@@ -52,21 +52,36 @@ to a function generator file targeting PeakTech P4165 with values adapted for 3.
 
 `$ python FGFreja.py -h`
 `FGFreja.py takes an infile with data samples and convert them into a file readable by specific function generators`
+
 `It can rescale and will clip indata so it is not outside the range of the function generator`
+
 `The indata can also be an expression of logic values, that is, 00001111 and convert them into analoige values for the function generator`
+
 `Indata file is a readable text file where the anaolouge values are expressed in voltage and seperated with a distinctive charater`
 
+
 `FGFreja.py -i <inputfile> -o <outputfile> -s <split character> -m <max value> -n <min value> -p <scale value> -f <function generator model> -l <language> -d <debug level> -g -z -c <logic level>`
+
 `if -o is omitted the output file will be at same place as inputfile with ending .bin`
+
 `if -f <fg> is present, <fg> will define the target function generator, if omitted, P4165 will be used as default`
+
                   `valid function generators are P4165, P4120, P4121, P4124, P4125`
+
 `if -j is present, then the infile be treatead as a stream of logic values, like 000111100`
+
 `if -m is present, then any value above this value will be cut to <max value>, <max value> is in volt`
+
 `if -n is present, then any value below this value will be cut to <min value>, <min value> is in volt`
+
 `if -s is present, then the character <split character> will be used to seperate values in the input file`
+
 `if -p is present, then input values will be scaled, <scale value> = min, max or a voltage level expressed as a floating point`
+
                   `if max, then all values are scaled until the lowest is equal to the function generators minimum value`
+
                   `if floating point value, then all values are multiplied with the scale valu but clipped by function generator max and min value`
+
 `if -l <val> is present, it will define the language used in the output text, valid values are 0 (English), 1 (Svenska)`
 `if -d is present, it will set the level of debug messages printed during execution`
 `if -g is present, it it will list all aviable funktion generators and then exit`
